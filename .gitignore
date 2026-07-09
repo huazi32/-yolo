@@ -1,0 +1,63 @@
+# Python cache / virtual envs
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.benchmarks/
+.mypy_cache/
+
+.venv/
+.venv312/
+.venv_wsl/
+lpr-env/
+
+# IDE files
+.idea/
+.vscode/
+
+# OS / logs
+*.log
+Thumbs.db
+Desktop.ini
+
+# Build / temp
+temp_paddle/
+8.0.0
+
+# Runtime outputs
+output/
+results*.avi
+results*.mp4
+results*.txt
+
+# Local media / bulky demo assets
+*.m3u8
+*.ts
+002.mp4
+static/images/*.mp4
+static/images/*.mkv
+static/images/*.avi
+static/images/*.mov
+static/images/*.mpeg
+static/images/*.mpg
+static/images/*.m4v
+static/images/*.wmv
+
+# Archives
+*.zip
+
+# Large local training / checkpoint artifacts not needed for GitHub source upload
+carClassify.pth
+resNet34.pth
+Car_resnet34/detectCar/resNet34.pth
+Car_resnet34/input/
+Car_resnet34/Evaluation/
+deep_sort/deep/checkpoint/ckpt.t7
+model_data/yolov4_tiny_weights_coco.pth
+model_data/yolov4_tiny_weights_voc.pth
+
+# Elastic Beanstalk files
+.elasticbeanstalk/*
+!.elasticbeanstalk/*.cfg.yml
+!.elasticbeanstalk/*.global.yml

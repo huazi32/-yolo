@@ -1,0 +1,49 @@
+backend: "auto"
+model_path: "model_data/license_plate_yolov5s.pt"
+
+conf_threshold: 0.35
+iou_threshold: 0.45
+input_size: [640, 640]
+device: "cuda:0"
+
+use_tracker: false
+ocr_use_gpu: true
+ocr_backend: "lprnet"
+ocr_interval: 6
+ocr_min_confidence: 0.90
+ocr_consensus_frames: 3
+ocr_consensus_ratio: 0.60
+ocr_history_size: 8
+ocr_min_crop_width: 88
+ocr_min_crop_height: 24
+ocr_min_sharpness: 18.0
+track_max_idle_frames: 72
+
+simple_tracker_iou_threshold: 0.12
+simple_tracker_max_center_distance: 2.4
+simple_tracker_max_age: 4
+
+max_visible_plates: 1
+label_font_size: 24
+log_min_frame_gap: 36
+frame_skip: 6
+max_proc_width: 960
+jpeg_quality: 80
+progress_interval: 120
+full_res_retry_interval: 4
+
+class_ids: null
+max_det: 100
+
+min_aspect_ratio: 1.4
+max_aspect_ratio: 8.0
+min_area: 60
+max_area_ratio: 0.20
+temporal_smoothing: true
+smoothing_alpha: 0.65
+max_center_shift_ratio: 1.5
+
+mtcnn_min_lp: [50, 15]
+
+letterbox: false
+half: false
